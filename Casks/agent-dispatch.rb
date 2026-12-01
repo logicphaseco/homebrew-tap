@@ -1,6 +1,6 @@
 cask "agent-dispatch" do
-  version "1.0.0"
-  sha256 "d81cab0c92e6fdfaf86fc26ec0ecf767975c9bb907e0712a4dfba02d8bad8e91"
+  version "1.1.0"
+  sha256 "84b360d8d08faae3b63363a8e4c4e8ecaa6f36c6a0cd5d06ccbb6d0c63dceef3"
 
   url "https://github.com/logicphaseco/agent-dispatch-releases/releases/download/v#{version}/AgentDispatch-#{version}-arm64.dmg"
   name "Agent Dispatch"
@@ -16,7 +16,7 @@ cask "agent-dispatch" do
   depends_on macos: ">= :sonoma"
   depends_on arch: :arm64
 
-  app "AgentDispatch.app"
+  app "Agent Dispatch.app"
 
   zap trash: [
     "~/Library/Application Support/AgentDispatch",
