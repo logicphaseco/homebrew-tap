@@ -1,6 +1,6 @@
 cask "agent-dispatch" do
-  version "1.1.0"
-  sha256 "84b360d8d08faae3b63363a8e4c4e8ecaa6f36c6a0cd5d06ccbb6d0c63dceef3"
+  version "1.2.0"
+  sha256 "800b8ca57c931213e78a573cfa927b4d1ecf532638de98579a43d0603a019132"
 
   url "https://github.com/logicphaseco/agent-dispatch-releases/releases/download/v#{version}/AgentDispatch-#{version}-arm64.dmg"
   name "Agent Dispatch"
