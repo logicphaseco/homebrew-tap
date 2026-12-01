@@ -2,12 +2,19 @@
 
 Official Homebrew Cask tap for macOS apps by **Logic Phase LLC**.
 
-## Install Agent Dispatch
-```zsh
-brew install --cask logicphaseco/tap/agent-dispatch
+## Agent Activity Monitor
+
+### Install
+```sh
+brew install --cask logicphaseco/tap/agent-activity-monitor
 ```
 
-## Uninstall
-```zsh
-brew uninstall --cask agent-dispatch
+### Upgrade
+```sh
+brew update && brew upgrade --cask logicphaseco/tap/agent-activity-monitor
+```
+
+### Uninstall
+```sh
+brew uninstall --cask agent-activity-monitor
 ```
