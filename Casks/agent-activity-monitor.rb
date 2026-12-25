@@ -1,6 +1,6 @@
 cask "agent-activity-monitor" do
-  version "1.12.1"
-  sha256 "7beb11c3723e0d4c1af75db9b6194922d2d3409c9813ecd10d793f40ace73997"
+  version "1.12.2"
+  sha256 "3d560c62343fdad5d27e702483d3e5e58542a5b2b70255b34819b6f0fc92135f"
 
   url "https://github.com/logicphaseco/agent-activity-monitor-releases/releases/download/v#{version}/AgentActivityMonitor-#{version}-arm64.dmg"
   name "Agent Activity Monitor"
