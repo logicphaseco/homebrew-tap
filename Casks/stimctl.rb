@@ -1,6 +1,6 @@
 cask "stimctl" do
-  version "1.0.0"
-  sha256 "b81bdc47944663b7e2ded95b7e5fcf82b2469206b22d6faf168e4db34d84e16f"
+  version "1.1.0"
+  sha256 "4e8cadb05ba6e31628bc684bca58d9e4f211b5f9b09ba20fc3005d9b2272ce0b"
 
   url "https://github.com/logicphaseco/stimctl-releases/releases/download/v#{version}/StimCtl-#{version}-arm64.dmg"
   name "StimCtl"
